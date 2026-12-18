@@ -850,7 +850,8 @@ MES College of Engineering
 
 Computer Science Engineering Student
 
-GitHub: [@shreyasudheer504-dev](https://github.com/shreyasudheer504-dev)
+- LinkedIn: https://www.linkedin.com/in/shreya-sudheer-7641b9345/
+- GitHub: https://github.com/shreyasudheer504-dev
 
 ---
 
