@@ -833,13 +833,10 @@ This project provided practical experience in:
 
 ---
 
-## 15. ## Group Members
+## 15. ## Author
 
-**1. Shreya Sudheer U**
+** Shreya Sudheer U**
 
-**2. Lakshmi Priya P V**
-
-**3.  Malavika P Raju**
 
 Computer Science and Engineering
 
