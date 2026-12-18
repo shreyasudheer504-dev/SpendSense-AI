@@ -833,7 +833,7 @@ This project provided practical experience in:
 
 ---
 
-## 15. ## Author
+## 15.  Author
 
  Shreya Sudheer U
 
